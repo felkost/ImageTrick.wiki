@@ -1,1 +1,1 @@
-Welcome to the ImageTrick wiki!
+Задачі Турніру Юних Інформатиків 2019
