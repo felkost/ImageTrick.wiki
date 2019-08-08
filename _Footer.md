@@ -14,10 +14,9 @@ https://github.com/mavlink/mavlink/blob/master/message_definitions/v1.0/common.x
 Час задано в мс, що відраховуються від 01.01.1970. Для аналізу варто перетворити ці дані в більш читаємий формат дати і часу.<br>
 
 Приклад коду, який перетворює час з мс в дату і час:<br>
-<p><code>
-from datetime import datetime <br />
-milliseconds = 1533042214.57574081 # час в мс, який задано в csv-файлі в першій колoнці "timestamp"
-date = datetime.fromtimestamp(milliseconds)
-date.strftime('%Y-%m-%d %H:%M:%S')
-</code>
+<p>
+<code>from datetime import datetime</code><br>
+<code>milliseconds = 1533042214.57574081 # час в мс, який задано в csv-файлі в першій колoнці "timestamp"</code><br>
+<code>date = datetime.fromtimestamp(milliseconds)</code><br>
+<code>date.strftime('%Y-%m-%d %H:%M:%S')</code><br>
 </p>
