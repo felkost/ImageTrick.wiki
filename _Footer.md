@@ -15,7 +15,7 @@ https://github.com/mavlink/mavlink/blob/master/message_definitions/v1.0/common.x
 
 Приклад коду, який перетворює час з мс в дату і час:<br>
 <code>
-from datetime import datetime
+from datetime import datetime <br>
 milliseconds = 1533042214.57574081 # час в мс, який задано в csv-файлі в першій колoнці "timestamp"
 date = datetime.fromtimestamp(milliseconds)
 date.strftime('%Y-%m-%d %H:%M:%S')
