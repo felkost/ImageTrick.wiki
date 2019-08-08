@@ -4,8 +4,7 @@
 1. встановити пакет: pip install pymavlink
 2. конвертувати файл: mavlogdump.py --types=ATTITUDE 2018-07-31-16-03-24.tlog > 2018-07-31-16-03-24.csv
 
-Замість "ATTITUDE" може бути інший тип повідомлення. Тип повідомлення визначає, які дані можна отримати з tlog.<br>
-більше про типи повідомлень описано за посиланнями:<br>
+Замість "ATTITUDE" може бути інший тип повідомлення. Тип повідомлення визначає, які дані можна отримати з tlog. Більше про типи повідомлень описано за посиланнями:<br>
 https://habr.com/ru/post/312592/<br>
 https://mavlink.io/en/messages/common.html<br>
 https://github.com/mavlink/mavlink/blob/master/message_definitions/v1.0/common.xml<br>
