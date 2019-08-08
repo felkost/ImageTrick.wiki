@@ -1,8 +1,8 @@
 До зображень додано файл 2018-07-31-16-03-24.tlog, який містить дані про політ дрона, починаючи вiд 2018-07-31.<br>
 
 Щоб отримати дані з цього файлу, необхідно (https://www.ardusub.com/operators-manual/logging.html):
-1. встановити пакет: pip install pymavlink
-2. конвертувати файл: mavlogdump.py --types=ATTITUDE 2018-07-31-16-03-24.tlog > 2018-07-31-16-03-24.csv
+1) встановити пакет: pip install pymavlink
+2) конвертувати файл: mavlogdump.py --types=ATTITUDE 2018-07-31-16-03-24.tlog > 2018-07-31-16-03-24.csv
 
 
 
