@@ -1,4 +1,5 @@
- До зображень додано файл .tlog, який містить дані про політ дрона.<br>
+До зображень додано файл .tlog, який містить дані про політ дрона.<br>
+
 https://www.ardusub.com/operators-manual/logging.html
 
 https://robotics.stackexchange.com/questions/1979/how-to-retrieve-parameters-from-mavlink-tlog-using-pymavlink
